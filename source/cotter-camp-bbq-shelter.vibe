@@ -1,0 +1,201 @@
+// Cotter Reserve Galvanised Skillion BBQ & Picnic Shelter (cotter-camp-bbq-shelter) — tangent-framed cubic organic loft
+requires [capability("capability.invoke")];
+
+let m_concrete_slab_1 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,0.00000,-1.60000],[1.09364,0.00165,-1.60000],[1.56317,0.00666,-1.60000],[1.86674,0.01534,-1.60000],[2.04226,0.02875,-1.60000],[2.10000,0.06000,-1.60000],[2.04226,0.09125,-1.60000],[1.86674,0.10466,-1.60000],[1.56317,0.11334,-1.60000],[1.09364,0.11835,-1.60000],[0.00000,0.12000,-1.60000],[-1.09364,0.11835,-1.60000],[-1.56317,0.11334,-1.60000],[-1.86674,0.10466,-1.60000],[-2.04226,0.09125,-1.60000],[-2.10000,0.06000,-1.60000],[-2.04226,0.02875,-1.60000],[-1.86674,0.01534,-1.60000],[-1.56317,0.00666,-1.60000],[-1.09364,0.00165,-1.60000]],[[0.00000,0.00000,0.00000],[1.09364,0.00165,0.00000],[1.56317,0.00666,0.00000],[1.86674,0.01534,0.00000],[2.04226,0.02875,0.00000],[2.10000,0.06000,0.00000],[2.04226,0.09125,0.00000],[1.86674,0.10466,0.00000],[1.56317,0.11334,0.00000],[1.09364,0.11835,0.00000],[0.00000,0.12000,0.00000],[-1.09364,0.11835,0.00000],[-1.56317,0.11334,0.00000],[-1.86674,0.10466,0.00000],[-2.04226,0.09125,0.00000],[-2.10000,0.06000,0.00000],[-2.04226,0.02875,0.00000],[-1.86674,0.01534,0.00000],[-1.56317,0.00666,0.00000],[-1.09364,0.00165,0.00000]],[[0.00000,0.00000,1.60000],[1.09364,0.00165,1.60000],[1.56317,0.00666,1.60000],[1.86674,0.01534,1.60000],[2.04226,0.02875,1.60000],[2.10000,0.06000,1.60000],[2.04226,0.09125,1.60000],[1.86674,0.10466,1.60000],[1.56317,0.11334,1.60000],[1.09364,0.11835,1.60000],[0.00000,0.12000,1.60000],[-1.09364,0.11835,1.60000],[-1.56317,0.11334,1.60000],[-1.86674,0.10466,1.60000],[-2.04226,0.09125,1.60000],[-2.10000,0.06000,1.60000],[-2.04226,0.02875,1.60000],[-1.86674,0.01534,1.60000],[-1.56317,0.00666,1.60000],[-1.09364,0.00165,1.60000]]],interpolation:"cubic",samples:2,caps:true});
+let m_post_nw_2 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-1.78500,0.08000,-1.35000],[-1.78995,0.08000,-1.37487],[-1.80404,0.08000,-1.39596],[-1.82513,0.08000,-1.41005],[-1.85000,0.08000,-1.41500],[-1.87487,0.08000,-1.41005],[-1.89596,0.08000,-1.39596],[-1.91005,0.08000,-1.37487],[-1.91500,0.08000,-1.35000],[-1.91005,0.08000,-1.32513],[-1.89596,0.08000,-1.30404],[-1.87487,0.08000,-1.28995],[-1.85000,0.08000,-1.28500],[-1.82513,0.08000,-1.28995],[-1.80404,0.08000,-1.30404],[-1.78995,0.08000,-1.32513]],[[-1.78500,1.30000,-1.35000],[-1.78995,1.30000,-1.37487],[-1.80404,1.30000,-1.39596],[-1.82513,1.30000,-1.41005],[-1.85000,1.30000,-1.41500],[-1.87487,1.30000,-1.41005],[-1.89596,1.30000,-1.39596],[-1.91005,1.30000,-1.37487],[-1.91500,1.30000,-1.35000],[-1.91005,1.30000,-1.32513],[-1.89596,1.30000,-1.30404],[-1.87487,1.30000,-1.28995],[-1.85000,1.30000,-1.28500],[-1.82513,1.30000,-1.28995],[-1.80404,1.30000,-1.30404],[-1.78995,1.30000,-1.32513]],[[-1.78500,2.60000,-1.35000],[-1.78995,2.60000,-1.37487],[-1.80404,2.60000,-1.39596],[-1.82513,2.60000,-1.41005],[-1.85000,2.60000,-1.41500],[-1.87487,2.60000,-1.41005],[-1.89596,2.60000,-1.39596],[-1.91005,2.60000,-1.37487],[-1.91500,2.60000,-1.35000],[-1.91005,2.60000,-1.32513],[-1.89596,2.60000,-1.30404],[-1.87487,2.60000,-1.28995],[-1.85000,2.60000,-1.28500],[-1.82513,2.60000,-1.28995],[-1.80404,2.60000,-1.30404],[-1.78995,2.60000,-1.32513]]],interpolation:"cubic",samples:2,caps:true});
+let m_post_ne_3 = capability.invoke("hypermedia.manifold.loft", {sections:[[[1.91500,0.08000,-1.35000],[1.91005,0.08000,-1.37487],[1.89596,0.08000,-1.39596],[1.87487,0.08000,-1.41005],[1.85000,0.08000,-1.41500],[1.82513,0.08000,-1.41005],[1.80404,0.08000,-1.39596],[1.78995,0.08000,-1.37487],[1.78500,0.08000,-1.35000],[1.78995,0.08000,-1.32513],[1.80404,0.08000,-1.30404],[1.82513,0.08000,-1.28995],[1.85000,0.08000,-1.28500],[1.87487,0.08000,-1.28995],[1.89596,0.08000,-1.30404],[1.91005,0.08000,-1.32513]],[[1.91500,1.30000,-1.35000],[1.91005,1.30000,-1.37487],[1.89596,1.30000,-1.39596],[1.87487,1.30000,-1.41005],[1.85000,1.30000,-1.41500],[1.82513,1.30000,-1.41005],[1.80404,1.30000,-1.39596],[1.78995,1.30000,-1.37487],[1.78500,1.30000,-1.35000],[1.78995,1.30000,-1.32513],[1.80404,1.30000,-1.30404],[1.82513,1.30000,-1.28995],[1.85000,1.30000,-1.28500],[1.87487,1.30000,-1.28995],[1.89596,1.30000,-1.30404],[1.91005,1.30000,-1.32513]],[[1.91500,2.60000,-1.35000],[1.91005,2.60000,-1.37487],[1.89596,2.60000,-1.39596],[1.87487,2.60000,-1.41005],[1.85000,2.60000,-1.41500],[1.82513,2.60000,-1.41005],[1.80404,2.60000,-1.39596],[1.78995,2.60000,-1.37487],[1.78500,2.60000,-1.35000],[1.78995,2.60000,-1.32513],[1.80404,2.60000,-1.30404],[1.82513,2.60000,-1.28995],[1.85000,2.60000,-1.28500],[1.87487,2.60000,-1.28995],[1.89596,2.60000,-1.30404],[1.91005,2.60000,-1.32513]]],interpolation:"cubic",samples:2,caps:true});
+let m_post_sw_4 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-1.78500,0.08000,1.35000],[-1.78995,0.08000,1.32513],[-1.80404,0.08000,1.30404],[-1.82513,0.08000,1.28995],[-1.85000,0.08000,1.28500],[-1.87487,0.08000,1.28995],[-1.89596,0.08000,1.30404],[-1.91005,0.08000,1.32513],[-1.91500,0.08000,1.35000],[-1.91005,0.08000,1.37487],[-1.89596,0.08000,1.39596],[-1.87487,0.08000,1.41005],[-1.85000,0.08000,1.41500],[-1.82513,0.08000,1.41005],[-1.80404,0.08000,1.39596],[-1.78995,0.08000,1.37487]],[[-1.78500,1.11000,1.35000],[-1.78995,1.11000,1.32513],[-1.80404,1.11000,1.30404],[-1.82513,1.11000,1.28995],[-1.85000,1.11000,1.28500],[-1.87487,1.11000,1.28995],[-1.89596,1.11000,1.30404],[-1.91005,1.11000,1.32513],[-1.91500,1.11000,1.35000],[-1.91005,1.11000,1.37487],[-1.89596,1.11000,1.39596],[-1.87487,1.11000,1.41005],[-1.85000,1.11000,1.41500],[-1.82513,1.11000,1.41005],[-1.80404,1.11000,1.39596],[-1.78995,1.11000,1.37487]],[[-1.78500,2.22000,1.35000],[-1.78995,2.22000,1.32513],[-1.80404,2.22000,1.30404],[-1.82513,2.22000,1.28995],[-1.85000,2.22000,1.28500],[-1.87487,2.22000,1.28995],[-1.89596,2.22000,1.30404],[-1.91005,2.22000,1.32513],[-1.91500,2.22000,1.35000],[-1.91005,2.22000,1.37487],[-1.89596,2.22000,1.39596],[-1.87487,2.22000,1.41005],[-1.85000,2.22000,1.41500],[-1.82513,2.22000,1.41005],[-1.80404,2.22000,1.39596],[-1.78995,2.22000,1.37487]]],interpolation:"cubic",samples:2,caps:true});
+let m_post_se_5 = capability.invoke("hypermedia.manifold.loft", {sections:[[[1.91500,0.08000,1.35000],[1.91005,0.08000,1.32513],[1.89596,0.08000,1.30404],[1.87487,0.08000,1.28995],[1.85000,0.08000,1.28500],[1.82513,0.08000,1.28995],[1.80404,0.08000,1.30404],[1.78995,0.08000,1.32513],[1.78500,0.08000,1.35000],[1.78995,0.08000,1.37487],[1.80404,0.08000,1.39596],[1.82513,0.08000,1.41005],[1.85000,0.08000,1.41500],[1.87487,0.08000,1.41005],[1.89596,0.08000,1.39596],[1.91005,0.08000,1.37487]],[[1.91500,1.11000,1.35000],[1.91005,1.11000,1.32513],[1.89596,1.11000,1.30404],[1.87487,1.11000,1.28995],[1.85000,1.11000,1.28500],[1.82513,1.11000,1.28995],[1.80404,1.11000,1.30404],[1.78995,1.11000,1.32513],[1.78500,1.11000,1.35000],[1.78995,1.11000,1.37487],[1.80404,1.11000,1.39596],[1.82513,1.11000,1.41005],[1.85000,1.11000,1.41500],[1.87487,1.11000,1.41005],[1.89596,1.11000,1.39596],[1.91005,1.11000,1.37487]],[[1.91500,2.22000,1.35000],[1.91005,2.22000,1.32513],[1.89596,2.22000,1.30404],[1.87487,2.22000,1.28995],[1.85000,2.22000,1.28500],[1.82513,2.22000,1.28995],[1.80404,2.22000,1.30404],[1.78995,2.22000,1.32513],[1.78500,2.22000,1.35000],[1.78995,2.22000,1.37487],[1.80404,2.22000,1.39596],[1.82513,2.22000,1.41005],[1.85000,2.22000,1.41500],[1.87487,2.22000,1.41005],[1.89596,2.22000,1.39596],[1.91005,2.22000,1.37487]]],interpolation:"cubic",samples:2,caps:true});
+let m_skillion_roof_6 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.00000,2.63040,-1.72634],[1.15614,2.63177,-1.72617],[1.65250,2.63591,-1.72564],[1.97341,2.64308,-1.72472],[2.15896,2.65417,-1.72330],[2.22000,2.68000,-1.72000],[2.15896,2.70583,-1.71670],[1.97341,2.71692,-1.71528],[1.65250,2.72409,-1.71436],[1.15614,2.72823,-1.71383],[0.00000,2.72960,-1.71366],[-1.15614,2.72823,-1.71383],[-1.65250,2.72409,-1.71436],[-1.97341,2.71692,-1.71528],[-2.15896,2.70583,-1.71670],[-2.22000,2.68000,-1.72000],[-2.15896,2.65417,-1.72330],[-1.97341,2.64308,-1.72472],[-1.65250,2.63591,-1.72564],[-1.15614,2.63177,-1.72617]],[[0.00000,2.41040,-0.00634],[1.15614,2.41177,-0.00617],[1.65250,2.41591,-0.00564],[1.97341,2.42308,-0.00472],[2.15896,2.43417,-0.00330],[2.22000,2.46000,-0.00000],[2.15896,2.48583,0.00330],[1.97341,2.49692,0.00472],[1.65250,2.50409,0.00564],[1.15614,2.50823,0.00617],[0.00000,2.50960,0.00634],[-1.15614,2.50823,0.00617],[-1.65250,2.50409,0.00564],[-1.97341,2.49692,0.00472],[-2.15896,2.48583,0.00330],[-2.22000,2.46000,0.00000],[-2.15896,2.43417,-0.00330],[-1.97341,2.42308,-0.00472],[-1.65250,2.41591,-0.00564],[-1.15614,2.41177,-0.00617]],[[0.00000,2.19040,1.71366],[1.15614,2.19177,1.71383],[1.65250,2.19591,1.71436],[1.97341,2.20308,1.71528],[2.15896,2.21417,1.71670],[2.22000,2.24000,1.72000],[2.15896,2.26583,1.72330],[1.97341,2.27692,1.72472],[1.65250,2.28409,1.72564],[1.15614,2.28823,1.72617],[0.00000,2.28960,1.72634],[-1.15614,2.28823,1.72617],[-1.65250,2.28409,1.72564],[-1.97341,2.27692,1.72472],[-2.15896,2.26583,1.72330],[-2.22000,2.24000,1.72000],[-2.15896,2.21417,1.71670],[-1.97341,2.20308,1.71528],[-1.65250,2.19591,1.71436],[-1.15614,2.19177,1.71383]]],interpolation:"cubic",samples:2,caps:true});
+let m_stainless_bbq_unit_7 = capability.invoke("hypermedia.manifold.loft", {sections:[[[-1.20000,0.06000,-0.58000],[-0.96946,0.07222,-0.58000],[-0.86349,0.10923,-0.58000],[-0.79392,0.17275,-0.58000],[-0.75338,0.26951,-0.58000],[-0.74000,0.48000,-0.58000],[-0.75338,0.69049,-0.58000],[-0.79392,0.78725,-0.58000],[-0.86349,0.85077,-0.58000],[-0.96946,0.88778,-0.58000],[-1.20000,0.90000,-0.58000],[-1.43054,0.88778,-0.58000],[-1.53651,0.85077,-0.58000],[-1.60608,0.78725,-0.58000],[-1.64662,0.69049,-0.58000],[-1.66000,0.48000,-0.58000],[-1.64662,0.26951,-0.58000],[-1.60608,0.17275,-0.58000],[-1.53651,0.10923,-0.58000],[-1.43054,0.07222,-0.58000]],[[-1.20000,0.04000,0.00000],[-0.96946,0.05280,0.00000],[-0.86349,0.09157,0.00000],[-0.79392,0.15812,0.00000],[-0.75338,0.25948,0.00000],[-0.74000,0.48000,0.00000],[-0.75338,0.70052,0.00000],[-0.79392,0.80188,0.00000],[-0.86349,0.86843,0.00000],[-0.96946,0.90720,0.00000],[-1.20000,0.92000,0.00000],[-1.43054,0.90720,0.00000],[-1.53651,0.86843,0.00000],[-1.60608,0.80188,0.00000],[-1.64662,0.70052,0.00000],[-1.66000,0.48000,0.00000],[-1.64662,0.25948,0.00000],[-1.60608,0.15812,0.00000],[-1.53651,0.09157,0.00000],[-1.43054,0.05280,0.00000]],[[-1.20000,0.06000,0.58000],[-0.96946,0.07222,0.58000],[-0.86349,0.10923,0.58000],[-0.79392,0.17275,0.58000],[-0.75338,0.26951,0.58000],[-0.74000,0.48000,0.58000],[-0.75338,0.69049,0.58000],[-0.79392,0.78725,0.58000],[-0.86349,0.85077,0.58000],[-0.96946,0.88778,0.58000],[-1.20000,0.90000,0.58000],[-1.43054,0.88778,0.58000],[-1.53651,0.85077,0.58000],[-1.60608,0.78725,0.58000],[-1.64662,0.69049,0.58000],[-1.66000,0.48000,0.58000],[-1.64662,0.26951,0.58000],[-1.60608,0.17275,0.58000],[-1.53651,0.10923,0.58000],[-1.43054,0.07222,0.58000]]],interpolation:"cubic",samples:2,caps:true});
+let m_picnic_table_8 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.85000,0.72000,-0.82000],[1.11061,0.72116,-0.82000],[1.23041,0.72469,-0.82000],[1.30905,0.73074,-0.82000],[1.35487,0.73995,-0.82000],[1.37000,0.76000,-0.82000],[1.35487,0.78005,-0.82000],[1.30905,0.78926,-0.82000],[1.23041,0.79531,-0.82000],[1.11061,0.79884,-0.82000],[0.85000,0.80000,-0.82000],[0.58939,0.79884,-0.82000],[0.46959,0.79531,-0.82000],[0.39095,0.78926,-0.82000],[0.34513,0.78005,-0.82000],[0.33000,0.76000,-0.82000],[0.34513,0.73995,-0.82000],[0.39095,0.73074,-0.82000],[0.46959,0.72469,-0.82000],[0.58939,0.72116,-0.82000]],[[0.85000,0.72000,0.00000],[1.11061,0.72116,0.00000],[1.23041,0.72469,0.00000],[1.30905,0.73074,0.00000],[1.35487,0.73995,0.00000],[1.37000,0.76000,0.00000],[1.35487,0.78005,0.00000],[1.30905,0.78926,0.00000],[1.23041,0.79531,0.00000],[1.11061,0.79884,0.00000],[0.85000,0.80000,0.00000],[0.58939,0.79884,0.00000],[0.46959,0.79531,0.00000],[0.39095,0.78926,0.00000],[0.34513,0.78005,0.00000],[0.33000,0.76000,0.00000],[0.34513,0.73995,0.00000],[0.39095,0.73074,0.00000],[0.46959,0.72469,0.00000],[0.58939,0.72116,0.00000]],[[0.85000,0.72000,0.82000],[1.11061,0.72116,0.82000],[1.23041,0.72469,0.82000],[1.30905,0.73074,0.82000],[1.35487,0.73995,0.82000],[1.37000,0.76000,0.82000],[1.35487,0.78005,0.82000],[1.30905,0.78926,0.82000],[1.23041,0.79531,0.82000],[1.11061,0.79884,0.82000],[0.85000,0.80000,0.82000],[0.58939,0.79884,0.82000],[0.46959,0.79531,0.82000],[0.39095,0.78926,0.82000],[0.34513,0.78005,0.82000],[0.33000,0.76000,0.82000],[0.34513,0.73995,0.82000],[0.39095,0.73074,0.82000],[0.46959,0.72469,0.82000],[0.58939,0.72116,0.82000]]],interpolation:"cubic",samples:2,caps:true});
+let m_table_pedestal_0_9 = capability.invoke("hypermedia.manifold.loft", {sections:[[[0.27000,0.08000,0.00000],[0.26619,0.08000,-0.01913],[0.25536,0.08000,-0.03536],[0.23913,0.08000,-0.04619],[0.22000,0.08000,-0.05000],[0.20087,0.08000,-0.04619],[0.18464,0.08000,-0.03536],[0.17381,0.08000,-0.01913],[0.17000,0.08000,-0.00000],[0.17381,0.08000,0.01913],[0.18464,0.08000,0.03536],[0.20087,0.08000,0.04619],[0.22000,0.08000,0.05000],[0.23913,0.08000,0.04619],[0.25536,0.08000,0.03536],[0.26619,0.08000,0.01913]],[[0.27000,0.45000,0.00000],[0.26619,0.45000,-0.01913],[0.25536,0.45000,-0.03536],[0.23913,0.45000,-0.04619],[0.22000,0.45000,-0.05000],[0.20087,0.45000,-0.04619],[0.18464,0.45000,-0.03536],[0.17381,0.45000,-0.01913],[0.17000,0.45000,-0.00000],[0.17381,0.45000,0.01913],[0.18464,0.45000,0.03536],[0.20087,0.45000,0.04619],[0.22000,0.45000,0.05000],[0.23913,0.45000,0.04619],[0.25536,0.45000,0.03536],[0.26619,0.45000,0.01913]],[[0.27000,0.76000,0.00000],[0.26619,0.76000,-0.01913],[0.25536,0.76000,-0.03536],[0.23913,0.76000,-0.04619],[0.22000,0.76000,-0.05000],[0.20087,0.76000,-0.04619],[0.18464,0.76000,-0.03536],[0.17381,0.76000,-0.01913],[0.17000,0.76000,-0.00000],[0.17381,0.76000,0.01913],[0.18464,0.76000,0.03536],[0.20087,0.76000,0.04619],[0.22000,0.76000,0.05000],[0.23913,0.76000,0.04619],[0.25536,0.76000,0.03536],[0.26619,0.76000,0.01913]]],interpolation:"cubic",samples:2,caps:true});
+let m_table_pedestal_1_10 = capability.invoke("hypermedia.manifold.loft", {sections:[[[1.53000,0.08000,0.00000],[1.52619,0.08000,-0.01913],[1.51536,0.08000,-0.03536],[1.49913,0.08000,-0.04619],[1.48000,0.08000,-0.05000],[1.46087,0.08000,-0.04619],[1.44464,0.08000,-0.03536],[1.43381,0.08000,-0.01913],[1.43000,0.08000,-0.00000],[1.43381,0.08000,0.01913],[1.44464,0.08000,0.03536],[1.46087,0.08000,0.04619],[1.48000,0.08000,0.05000],[1.49913,0.08000,0.04619],[1.51536,0.08000,0.03536],[1.52619,0.08000,0.01913]],[[1.53000,0.45000,0.00000],[1.52619,0.45000,-0.01913],[1.51536,0.45000,-0.03536],[1.49913,0.45000,-0.04619],[1.48000,0.45000,-0.05000],[1.46087,0.45000,-0.04619],[1.44464,0.45000,-0.03536],[1.43381,0.45000,-0.01913],[1.43000,0.45000,-0.00000],[1.43381,0.45000,0.01913],[1.44464,0.45000,0.03536],[1.46087,0.45000,0.04619],[1.48000,0.45000,0.05000],[1.49913,0.45000,0.04619],[1.51536,0.45000,0.03536],[1.52619,0.45000,0.01913]],[[1.53000,0.76000,0.00000],[1.52619,0.76000,-0.01913],[1.51536,0.76000,-0.03536],[1.49913,0.76000,-0.04619],[1.48000,0.76000,-0.05000],[1.46087,0.76000,-0.04619],[1.44464,0.76000,-0.03536],[1.43381,0.76000,-0.01913],[1.43000,0.76000,-0.00000],[1.43381,0.76000,0.01913],[1.44464,0.76000,0.03536],[1.46087,0.76000,0.04619],[1.48000,0.76000,0.05000],[1.49913,0.76000,0.04619],[1.51536,0.76000,0.03536],[1.52619,0.76000,0.01913]]],interpolation:"cubic",samples:2,caps:true});
+let assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Cotter Reserve Galvanised Skillion BBQ & Picnic Shelter",parts:[{key:"concrete_slab",mesh:m_concrete_slab_1,semantic_id:"made:ConcretePlinth#slab",color:[0.54000,0.52000,0.49000,1.00000],roughness:0.88,metallic:0.02,shading:"smooth"},{key:"post_nw",parent:"concrete_slab",mesh:m_post_nw_2,semantic_id:"made:GalvanisedPost#post_nw",color:[0.62000,0.65000,0.67000,1.00000],roughness:0.38,metallic:0.78,shading:"smooth"},{key:"post_ne",parent:"concrete_slab",mesh:m_post_ne_3,semantic_id:"made:GalvanisedPost#post_ne",color:[0.62000,0.65000,0.67000,1.00000],roughness:0.38,metallic:0.78,shading:"smooth"},{key:"post_sw",parent:"concrete_slab",mesh:m_post_sw_4,semantic_id:"made:GalvanisedPost#post_sw",color:[0.62000,0.65000,0.67000,1.00000],roughness:0.38,metallic:0.78,shading:"smooth"},{key:"post_se",parent:"concrete_slab",mesh:m_post_se_5,semantic_id:"made:GalvanisedPost#post_se",color:[0.62000,0.65000,0.67000,1.00000],roughness:0.38,metallic:0.78,shading:"smooth"},{key:"skillion_roof",parent:"concrete_slab",mesh:m_skillion_roof_6,semantic_id:"made:SkillionRoof#roof",color:[0.56000,0.59000,0.62000,1.00000],roughness:0.36,metallic:0.74,shading:"smooth"},{key:"stainless_bbq_unit",parent:"concrete_slab",mesh:m_stainless_bbq_unit_7,semantic_id:"made:ParkElectricBbq#unit",color:[0.76000,0.78000,0.80000,1.00000],roughness:0.24,metallic:0.86,shading:"smooth"},{key:"picnic_table",parent:"concrete_slab",mesh:m_picnic_table_8,semantic_id:"made:TimberPicnicTable#table",color:[0.48000,0.31000,0.18000,1.00000],roughness:0.72,metallic:0.02,shading:"smooth"},{key:"table_pedestal_0",parent:"concrete_slab",mesh:m_table_pedestal_0_9,semantic_id:"made:TableFrame#p_0",color:[0.24000,0.25000,0.27000,1.00000],roughness:0.48,metallic:0.68,shading:"smooth"},{key:"table_pedestal_1",parent:"concrete_slab",mesh:m_table_pedestal_1_10,semantic_id:"made:TableFrame#p_1",color:[0.24000,0.25000,0.27000,1.00000],roughness:0.48,metallic:0.68,shading:"smooth"}]});
+
+let dom_ax_1_sockets = "poiesis:hasPlantingSocket poiesis:hasStockingSocket";
+let frame_mesh = assembly.mesh;
+let unwrapped = capability.invoke("hypermedia.surface.unwrap_slim", { mesh: frame_mesh, iterations: 6 });
+let mikkt = capability.invoke("hypermedia.surface.compute_mikktspace", { mesh: frame_mesh, uvs: unwrapped.uvs });
+let surface_maps = capability.invoke("hypermedia.surface.synthesize_maps", {
+    side: 512, seed: 20200106, tint: [0.5600, 0.5900, 0.6200], contrast: 0.28, relief: 0.004,
+    bands: [8, 3], band_strength: 0.30, roughness: 0.440, metallic: 0.580
+});
+let surface_pbr_set = capability.invoke("hypermedia.surface.pack_pbr_set", {
+    colour: surface_maps.colour, normal: surface_maps.normal, orm: surface_maps.orm
+});
+let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
+    closure: "principled_v2", base_color: [0.5600, 0.5900, 0.6200],
+    roughness: 0.440, metallic: 0.580, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
+});
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
+    colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
+    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter", topology: true, spatial_index: true
+});
+let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
+    source: pbr_base,
+    joints: [
+        {iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#shelter_slab",swing_twist_rad:[0.02000,0.02000,-0.02000,0.02000],solver_regime:0,bone_length_m:2.20000,segment_mass_kg:2400.00000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#bbq_ignition_timer",parent:0,swing_twist_rad:[0.05000,0.05000,-3.14000,3.14000],solver_regime:1,bone_length_m:0.20000,segment_mass_kg:35.00000,epistemic_tier:1,confidence_q8:242},
+        {iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#roof_thermal_flex",parent:0,swing_twist_rad:[0.03000,0.03000,-0.03000,0.03000],solver_regime:1,bone_length_m:2.40000,segment_mass_kg:380.00000,epistemic_tier:1,confidence_q8:242}
+    ]
+});
+let rig_binds = [
+        {iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#shelter_slab",world_position_m:[0.0,0.000,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#bbq_ignition_timer",world_position_m:[0.0,1.169,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]},
+        {iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#roof_thermal_flex",world_position_m:[0.0,2.337,0.0],world_rotor_wxyz:[1.0,0.0,0.0,0.0]}
+];
+let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 3.58, actor_group_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#shelter_slab", context_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter"
+});
+let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
+    source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
+    falloff_m: 3.58, actor_group_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#shelter_slab", context_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter",
+    morph_targets: [
+        { iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#morph_primary_flex", deltas: [{ vertex: 0, position_m: [0.0, 0.008, 0.0] }, { vertex: 1, position_m: [0.0, 0.005, 0.003] }] },
+        { iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#morph_secondary_settle", deltas: [{ vertex: 2, position_m: [0.0, -0.006, 0.0] }, { vertex: 3, position_m: [0.003, -0.004, 0.0] }] }
+    ]
+});
+let pheno_a = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.02, mass_kg: 2646.100, rest_height_m: 2.750,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: -0.008, initial_spring_velocity_m_s: 0.0
+});
+let pheno_b = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics", {
+    source: base_skin.mesh, steps: 2, step_s: 0.02, mass_kg: 2983.900, rest_height_m: 2.750,
+    pivot_m: [0.0, 0.0, 0.0], initial_spring_displacement_m: 0.008, initial_spring_velocity_m_s: 0.0
+});
+let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
+    source: skl2.container_10d,
+    taxon_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter",
+    envelope: {
+        length_m: [2.016, 9.408],
+        width_m: [1.566, 7.308],
+        height_m: [1.238, 5.775],
+        mass_kg: [1829.750, 4363.250]
+    },
+    frame_mass_kg: 2815.00,
+    phenotypes: [
+        { mesh: base_skin.mesh, mass_kg: 2815.00 },
+        { mesh: pheno_a.mesh, mass_kg: 2646.10 },
+        { mesh: pheno_b.mesh, mass_kg: 2983.90 }
+    ],
+    mode_count: 2,
+    affordances: [
+        {action_iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#act_gather_picnic_table",anchor_joint_iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#shelter_slab",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/public_park_gathering",category:"physical"},
+        {action_iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#act_activate_park_bbq",anchor_joint_iri:"https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#shelter_slab",capability_iri:"https://qualia.poiesis.org/ontology#ArtefactAffordance",topic_iri:"https://qualia.poiesis.org/topic/public_amenity_use",category:"physical"}
+    ],
+    developmental_keyframes: [
+        { age_days: 0.0, stage: 1, crown_scale: 0.98, trunk_scale: 0.98, lai_multiplier: 0.96 },
+        { age_days: 3650.0, stage: 2, crown_scale: 1.00, trunk_scale: 1.00, lai_multiplier: 1.00 }
+    ]
+});
+let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
+    source: base_skin.mesh,
+    geometry_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#gtop",
+    metric_regime: "Euclidean",
+    graphs: [{
+        graph_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#poiesis_planting_and_stocking_sockets",
+        role: "SemanticOverlay",
+        morphology: "DirectedMultigraph",
+        anchors: [
+            { domain: "Vertex", cell_index: 0 },
+            { domain: "Vertex", cell_index: 1 },
+            { domain: "Vertex", cell_index: 2 },
+            { domain: "Vertex", cell_index: 3 }
+        ],
+        edges: []
+    }]
+});
+let xpbd_state = capability.invoke("hypermedia.kinetics.step_island_xpbd", {
+    bodies: [
+        { id: "root", position: [0.0, 0.962, 0.0], velocity: [0.0, 0.0, 0.0], radius: 1.218, inv_mass: 0.0 },
+        { id: "coupled", position: [0.0, 1.788, 0.1], velocity: [0.0, 0.0, 0.1], radius: 0.766, inv_mass: 0.05 }
+    ],
+    area_override: { bounds_min: [-24.0, -1.0, -24.0], bounds_max: [24.0, 24.0, 24.0], gravity: [0.0, -9.81, 0.0], linear_damping: 0.22, wind: [0.4, 0.0, 0.2] },
+    dt: 0.016, steps: 4, substeps: 2, ground_y: 0.0
+});
+let nla_eval = capability.invoke("hypermedia.kinetics.evaluate_nla_channelbag", {
+    strips: [{name:"rest_alert",start_time:0.00,end_time:1.25,weight:1.0,blend_mode:"replace",start_val:[0.0,0.0,0.0],end_val:[0.0,0.060,0.0],transition:"sine"},{name:"hotplate_thermal_cycle",start_time:0.15,end_time:1.37,weight:1.0,blend_mode:"replace",start_val:[0.0,0.0,0.0],end_val:[0.0,0.070,0.0],transition:"sine"}],
+    eval_time: 0.6
+});
+let kf_track = capability.invoke("hypermedia.kinetics.interpolate_keyframes", {
+    keyframes: [
+        { time: 0.0, value: [0.0, 0.0, 0.0] },
+        { time: 0.6, value: [0.0, 0.22, 0.0] },
+        { time: 1.2, value: [0.0, 0.0, 0.0] }
+    ],
+    fps: 24, duration: 1.2, easing: "smoothstep", property: "rotation"
+});
+let ik_chain = capability.invoke("hypermedia.kinetics.solve_two_bone_ik", {
+    root: [0.0, 1.375, 0.0], target: [0.15, 0.0, 0.15], pole: [0.0, 2.062, 0.35],
+    upper_length: 0.880, lower_length: 0.825
+});
+let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
+    prev_position: [0.0, 0.0, 0.0], prev_rotation: [0.0, 0.0, 0.0, 1.0],
+    curr_position: [0.0, 0.005, 0.05], curr_rotation: [0.0, 0.0218, 0.0, 0.9997], alpha: 0.5, teleport: false
+});
+let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 960, max_error: 0.04 });
+let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 320, max_error: 0.09 });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#lod2", topology: true, spatial_index: true });
+let impostor_src = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: frame_mesh, bsdf_graph: bsdf.bsdf_json, entity_iri: "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter#impostor-src", topology: true, spatial_index: false
+});
+let impostor = capability.invoke("hypermedia.manifold.build_cluster_dag_and_impostor", {
+    source_10d: impostor_src, bake_octahedral_impostor: true, impostor_grid: 4, impostor_view_resolution: 16
+});
+let continuum_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
+    origin_lat_lon: [-35.324, 148.941], base_elevation_m: 512.0, grid_side: 16, record_mode: "strata",
+    strokes: [
+        { op: "raise", x: 8.0, y: 8.0, radius: 4.5, strength: 0.12, falloff: "gaussian" },
+        { op: "smooth", x: 8.0, y: 8.0, radius: 6.0, strength: 0.22, falloff: "gaussian" }
+    ]
+});
+let field_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-3.0, 0.0, -3.0], voxel_size: 1.5, grid_dims: [4, 3, 4], epoch_s: 1732060800.0,
+    sources: [{ position: [0.0, 1.650, 0.0], e_amplitude: [4.2, 3.6, 2.8], wavelength_nm: 555.0, phase: 0.0, stokes: [0.12, 0.0, 0.0] }],
+    dipoles: [{ position: [0.0, 1.100, 0.0], dipole_moment: [0.01, 0.03, 0.01], carrier_hz: 7.83, potential_v: 12.0, label: "ambient_field_coupling" }],
+    constitutive: { epsilon_r: 3.4, mu_r: 1.0, conductivity_s_per_m: 0.012, model: "made_world_embodiment_shell", label: "cotter-camp-bbq-shelter emf" }
+});
+let spectral_slice = capability.invoke("hypermedia.electromagnetics.render_spectral_slice", { emf: field_emf, axis: "z", slice_index: 1, width: 128, height: 128, exposure: 1.25 });
+let spectral_slice_png = capability.invoke("hypermedia.radiance.encode_rgba_png", { image: spectral_slice });
+let tone_a = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 160.0, sample_rate: 48000, frames: 2400, amplitude: 0.18 });
+let tone_b = capability.invoke("hypermedia.acoustics.synthesize_tone", { frequency: 340.0, sample_rate: 48000, frames: 1800, amplitude: 0.11 });
+let tone_filt = capability.invoke("hypermedia.acoustics.filter_biquad", { audio: tone_a, mode: "lowpass", cutoff_hz: 352.0, q: 0.72, gain_db: 0.0 });
+let mixed_cue = capability.invoke("hypermedia.acoustics.mix_tracks", {
+    tracks: [
+        { audio: tone_filt, gain: 0.78, offset_seconds: 0.0, fade_in_seconds: 0.01, fade_out_seconds: 0.03 },
+        { audio: tone_b, gain: 0.34, offset_seconds: 0.02, fade_in_seconds: 0.01, fade_out_seconds: 0.02 }
+    ],
+    master_gain: 0.64
+});
+let cue_qac = capability.invoke("hypermedia.acoustics.encode_aac", {
+    audio: mixed_cue, bitrate: 64000, format: "qac", species_id: "cotter-camp-bbq-shelter", cue_profile: "acoustic_pcm_stft_hoa_modal_v1"
+});
+let vbc = capability.invoke("qualia.vibe.decompile_merge_and_legislate_cof", {
+    op: "compile_vibe_bytecode",
+    parameters: { source: "actuation.vibe" }
+});
+
+let _chain_used = [xpbd_state, nla_eval, kf_track, ik_chain, motor_fti, spectral_slice];
+let mut asset = { files: [
+    { key: "cotter-camp-bbq-shelter.10d", resource: assembly.container_10d },
+    { key: "cotter-camp-bbq-shelter-pbr.10d", resource: eont_10d.container_10d },
+    { key: "lods/lod0.10d", resource: skinned.container_10d },
+    { key: "lods/lod1.10d", resource: lod1_10d },
+    { key: "lods/lod2.10d", resource: lod2_10d },
+    { key: "lods/impostor.10d", resource: impostor.asset },
+    { key: "cotter-camp-bbq-shelter-gtop.q42", resource: gtop_res.gtop },
+    { key: "cotter-camp-bbq-shelter-material.m64", resource: continuum_m64 },
+    { key: "cotter-camp-bbq-shelter-field.emf", resource: field_emf },
+    { key: "cotter-camp-bbq-shelter-cue.qac", resource: cue_qac },
+    { key: "actuation.vbc", resource: vbc },
+    { key: "surface-albedo.png", resource: surface_pbr_set.colour },
+    { key: "surface-normal.png", resource: surface_pbr_set.normal },
+    { key: "surface-orm.png", resource: surface_pbr_set.orm },
+    { key: "spectral-slice.png", resource: spectral_slice_png },
+    { key: "turnaround.png", resource: assembly.turntable_png },
+    { key: "blueprint.svg", resource: assembly.blueprint_svg }
+] };

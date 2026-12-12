@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "cotter-camp-bbq-shelter",
+  "domain": "made_world",
+  "work_packet": "COTTER-CAMP-V2",
+  "entity_iri": "https://qualia.poiesis.org/entities/cotter-camp-bbq-shelter",
+  "entry_source": "source/cotter-camp-bbq-shelter.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}
